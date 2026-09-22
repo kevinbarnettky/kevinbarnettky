@@ -30,6 +30,14 @@ Hand-coded HTML and CSS, Node, SQLite, Caddy. No framework I don't need.
 
 ---
 
+## Public repositories
+
+- [small-office-it-checklist](https://github.com/kevinbarnettky/small-office-it-checklist) - a plain English IT and security checklist for offices with no IT department
+- [ky-small-business-security-rules](https://github.com/kevinbarnettky/ky-small-business-security-rules) - what HIPAA, the FTC Safeguards Rule and Kentucky breach law actually require of a small office
+- [print-kit](https://github.com/kevinbarnettky/print-kit) - Python scripts for print-ready business cards and QR codes that are tested before printing
+
+---
+
 ## Elsewhere
 
 - [kevinbarnettky.com](https://kevinbarnettky.com/)
